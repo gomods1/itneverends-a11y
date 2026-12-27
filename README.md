@@ -12,7 +12,7 @@ work the way you are used to. There is no separate voice and no menu navigation 
 
 ## Install
 
-1. Download the zip from the [latest release](https://github.com/ogomez92/itneverends-a11y/releases/latest) and extract all of it.
+1. Download the zip from the [latest release](https://github.com/gomods1/itneverends-a11y/releases/latest) and extract all of it.
 2. Close the game and run `Install.cmd`. It finds the game through Steam. Windows may ask you to confirm, because the file
    came from the internet.
 3. Start the game from Steam as usual.
@@ -56,5 +56,5 @@ with a program that only gets the sounds and the spoken text, with a person's re
 
 - Cable connect and the firewall can be won reliably. The router is hard: about one try in three.
 - **It has not been tested by a blind player yet.** How it sounds, and whether anything is said twice or too much, can only be
-  judged by ear. [Reports](https://github.com/ogomez92/itneverends-a11y/issues) are very welcome.
+  judged by ear. [Reports](https://github.com/gomods1/itneverends-a11y/issues) are very welcome.
 - Not tested: the new employee onboarding, retiring, the desktop shortcuts and Twitch mode.
