@@ -1,0 +1,12 @@
+{"out_dir": "cues", "sounds": [
+  {"out": "goal.wav", "sr": 48000, "duration": 0.28, "layers": [{"type": "synth", "inst": "marimba", "notes": "E5", "dur": 0.22, "vel": 0.8, "params": {"decay": 0.35}}], "normalize": -3},
+  {"out": "danger.wav", "sr": 48000, "duration": 0.14, "layers": [{"type": "synth", "inst": "clav", "notes": "A3", "dur": 0.09, "vel": 0.9}], "fx": [{"type": "lowpass", "cutoff": 3200}], "normalize": -3},
+  {"out": "hum.wav", "sr": 48000, "duration": 1.0, "loop": 0.2, "layers": [{"type": "synth", "inst": "saw", "notes": "A3", "dur": 1.4, "vel": 0.7}], "fx": [{"type": "lowpass", "cutoff": 1800}], "normalize": -6},
+  {"out": "wall.wav", "sr": 48000, "duration": 0.09, "layers": [{"type": "sfx", "kind": "static", "params": {"dur": 0.07, "color": "pink"}}], "fx": [{"type": "bandpass", "center": 1100, "q": 0.8}], "normalize": -4},
+  {"out": "aligned.wav", "sr": 48000, "duration": 0.09, "layers": [{"type": "drum", "kind": "clave", "vel": 0.8}], "fx": [{"type": "lowpass", "cutoff": 4500}], "normalize": -4},
+  {"out": "step.wav", "sr": 48000, "duration": 0.05, "layers": [{"type": "sfx", "kind": "click", "params": {"tone": 1400}}], "normalize": -10},
+  {"out": "hit.wav", "sr": 48000, "duration": 0.4, "layers": [{"type": "seq", "inst": "kalimba", "steps": "C5:0.08 G5:0.3"}], "normalize": -3},
+  {"out": "lost.wav", "sr": 48000, "duration": 0.4, "layers": [{"type": "sfx", "kind": "error", "params": {"freq": 160, "dur": 0.3}}], "fx": [{"type": "lowpass", "cutoff": 2200}], "normalize": -5},
+  {"out": "keep.wav", "sr": 48000, "duration": 1.0, "loop": 0.2, "layers": [{"type": "synth", "inst": "sine", "notes": "C5", "dur": 1.4, "vel": 0.7}], "normalize": -6},
+  {"out": "spam.wav", "sr": 48000, "duration": 1.0, "loop": 0.2, "layers": [{"type": "synth", "inst": "pwm", "notes": "D3", "dur": 1.4, "vel": 0.8}], "fx": [{"type": "lowpass", "cutoff": 1600}], "normalize": -6}
+]}
